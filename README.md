@@ -1,6 +1,7 @@
-# 🛡️ Portfólio de Cibersegurança | Cloud Security, GRC & Pentest
+# 🛡️ Portfólio de Cibersegurança | Governança (GRC), Defesa & Segurança Ofensiva
 
-> **Segurança em Nuvem, Governança (GRC) e Segurança Ofensiva** — Conectando fundamentos técnicos de infraestrutura Linux e testes de intrusão à triagem de incidentes em nuvem, agentes de IA defensivos e **Governança, Riscos e Conformidade (GRC)**.
+> **Segurança da Informação, Governança (GRC) e Segurança Ofensiva** — Conectando fundamentos técnicos de infraestrutura e testes de intrusão à triagem de incidentes, agentes de IA defensivos e **Governança, Riscos e Conformidade (GRC)**.
+
 
 ---
 
